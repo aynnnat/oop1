@@ -3,14 +3,18 @@ class Event {
     private int price;
 
     public Event(String title, int price) {
-        this.title = title;
-        this.price = price;
+        this.title =title;
+        this.price =price;
     }
 
-    public String getTitle() { return title; }
-    public void setTitle(String title) { this.title = title; }
-    public int getPrice() { return price; }
-    public void setPrice(int price) { this.price = price; }
+    public String getTitle() { 
+        return title; }
+    public void setTitle(String title) { 
+        this.title = title; }
+    public int getPrice() { 
+        return price; }
+    public void setPrice(int price) { 
+        this.price=price; }
 
     public void printInfo() {
         System.out.println("Event: " + title + ", price " + price);
@@ -26,10 +30,14 @@ class Participant {
         this.age = age;
     }
 
-    public String getName() { return name; }
-    public void setName(String name) { this.name = name; }
-    public int getAge() { return age; }
-    public void setAge(int age) { this.age = age; }
+    public String getName() { 
+        return name; }
+    public void setName(String name) { 
+        this.name = name; }
+    public int getAge() { 
+        return age; }
+    public void setAge(int age) { 
+        this.age = age; }
 
     public void printInfo() {
         System.out.println("Participant: " + name + ", age " + age);
@@ -41,14 +49,18 @@ class Organizer {
     private int experience;
 
     public Organizer(String name, int experience) {
-        this.name = name;
+        this.name =name;
         this.experience = experience;
     }
 
-    public String getName() { return name; }
-    public void setName(String name) { this.name = name; }
-    public int getExperience() { return experience; }
-    public void setExperience(int experience) { this.experience = experience; }
+    public String getName() { 
+        return name; }
+    public void setName(String name) { 
+        this.name= name; }
+    public int getExperience() { 
+        return experience; }
+    public void setExperience(int experience) { 
+        this.experience = experience; }
 
     public void printInfo() {
         System.out.println("Organizer: " + name + ", experience " + experience);
@@ -57,12 +69,12 @@ class Organizer {
 
 public class Main {
     public static void main(String[] args) {
-        Event e1 = new Event("Concert", 5000);
-        Event e2 = new Event("Hackathon", 1000);
-        Participant p1 = new Participant("Ali", 19);
-        Participant p2 = new Participant("Dana", 17);
-        Organizer o1 = new Organizer("Aidana", 5);
-        Organizer o2 = new Organizer("Timur", 2);
+        Event e1 =new Event("Concert", 5000);
+        Event e2 =new Event("Hackathon", 1000);
+        Participant p1 =new Participant("Ali", 19);
+        Participant p2 =new Participant("Dana", 17);
+        Organizer o1 =new Organizer("Aidana", 5);
+        Organizer o2 =new Organizer("Timur", 2);
 
         e1.printInfo();
         e2.printInfo();
