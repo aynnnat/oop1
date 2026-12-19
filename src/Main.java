@@ -3,22 +3,15 @@ class Event {
     private int price;
 
     public Event(String title, int price) {
-        this.title =title;
-        this.price =price;
+        this.title=title;
+        this.price = price;
     }
 
-    public String getTitle() { 
+    public String getTitle() {
         return title; }
-    public void setTitle(String title) { 
-        this.title = title; }
-    public int getPrice() { 
-        return price; }
-    public void setPrice(int price) { 
-        this.price=price; }
 
-    public void printInfo() {
-        System.out.println("Event: " + title + ", price " + price);
-    }
+    public int getPrice() {
+        return price; }
 }
 
 class Participant {
@@ -26,22 +19,14 @@ class Participant {
     private int age;
 
     public Participant(String name, int age) {
-        this.name = name;
-        this.age = age;
+        this.name =name;
+        this.age =age;
     }
 
-    public String getName() { 
+    public String getName() {
         return name; }
-    public void setName(String name) { 
-        this.name = name; }
-    public int getAge() { 
+    public int getAge() {
         return age; }
-    public void setAge(int age) { 
-        this.age = age; }
-
-    public void printInfo() {
-        System.out.println("Participant: " + name + ", age " + age);
-    }
 }
 
 class Organizer {
@@ -50,21 +35,13 @@ class Organizer {
 
     public Organizer(String name, int experience) {
         this.name =name;
-        this.experience = experience;
+        this.experience =experience;
     }
 
-    public String getName() { 
+    public String getName() {
         return name; }
-    public void setName(String name) { 
-        this.name= name; }
-    public int getExperience() { 
+    public int getExperience() {
         return experience; }
-    public void setExperience(int experience) { 
-        this.experience = experience; }
-
-    public void printInfo() {
-        System.out.println("Organizer: " + name + ", experience " + experience);
-    }
 }
 
 public class Main {
@@ -76,17 +53,17 @@ public class Main {
         Organizer o1 =new Organizer("Aidana", 5);
         Organizer o2 =new Organizer("Arlan", 2);
 
-        e1.printInfo();
-        e2.printInfo();
-        p1.printInfo();
-        p2.printInfo();
-        o1.printInfo();
-        o2.printInfo();
+        System.out.println("Event: "+e1.getTitle()+", price " +e1.getPrice());
+        System.out.println("Event: "+e2.getTitle()+", price " + e2.getPrice());
+        System.out.println("Participant: "+p1.getName()+", age " +p1.getAge());
+        System.out.println("Participant: "+p2.getName()+", age " +p2.getAge());
+        System.out.println("Organizer: "+o1.getName()+", experience " +o1.getExperience());
+        System.out.println("Organizer: "+o2.getName()+", experience " +o2.getExperience());
 
         if (e1.getPrice() > e2.getPrice()) {
-            System.out.println(e1.getTitle() + " is more expensive");
+            System.out.println(e1.getTitle() +" is more expensive");
         } else {
-            System.out.println(e2.getTitle() + " is more expensive");
+            System.out.println(e2.getTitle() +" is more expensive");
         }
 
         if (p1.getAge() > p2.getAge()) {
@@ -102,3 +79,4 @@ public class Main {
         }
     }
 }
+
