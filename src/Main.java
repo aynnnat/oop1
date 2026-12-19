@@ -71,10 +71,10 @@ public class Main {
     public static void main(String[] args) {
         Event e1 =new Event("Concert", 5000);
         Event e2 =new Event("Hackathon", 1000);
-        Participant p1 =new Participant("Ali", 19);
-        Participant p2 =new Participant("Dana", 17);
+        Participant p1 =new Participant("Dulat", 19);
+        Participant p2 =new Participant("Aru", 17);
         Organizer o1 =new Organizer("Aidana", 5);
-        Organizer o2 =new Organizer("Timur", 2);
+        Organizer o2 =new Organizer("Arlan", 2);
 
         e1.printInfo();
         e2.printInfo();
